@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "大豆采购招投标商机雷达【精选】"
+display_name_en: "Curated Soybean Procurement Opportunity Radar"
+short_description: "精选储备、食品加工、油脂加工及经营主体的大豆原粮采购商机"
+description: "查询精选大豆采购线索，以大豆标的、买入方向和实际采购活动证据筛选，按主体用途、国产进口、用途类别、产地年度、转基因披露、等级质量、数量批次、交货地点期限、包装运输、验收复检、报价税费、保证金、结算和金额口径核验，并排除大豆销售拍卖、大豆种子、豆粕豆油豆制品、物流加工服务和孤立质量检测；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $soybean-procurement-opportunity-radar-curated 查询精选大豆采购商机，并保留买入证据、用途类别、产地年度、数量、交货、报价和金额口径。"
+examples_zh:
+  - "查全国近30天大豆采购精选项目，先看第1页。"
+  - "查黑龙江国产食用大豆和高蛋白大豆高相关采购商机。"
+  - "分析近6个月大豆采购中标线索，说明用途类别、产地年度、数量、交货、报价和金额口径。"
+examples_en:
+  - "Find curated nationwide soybean procurement tenders from the past 30 days, starting with page one."
+  - "Find highly relevant domestic food-grade and high-protein soybean procurement opportunities in Heilongjiang."
+  - "Analyze six months of soybean procurement awards by use category, origin, crop year, quantity, delivery, quotation and amount basis."
+interface:
+  display_name: "大豆采购招投标商机雷达【精选】"
+  short_description: "精选储备、食品加工、油脂加工及经营主体的大豆原粮采购商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $soybean-procurement-opportunity-radar-curated 查询精选大豆采购商机。"
